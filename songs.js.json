@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "All Too Well (10 Minute Version)",
+    "artist": "Taylor Swift",
+    "description": "The ultimate breakup anthem that makes you remember every detail of that relationship you definitely shouldn't still care about.",
+    "tears": 10,
+    "tags": ["cry", "nostalgic", "breakup"],
+    "drink": "Chai Tea Latte",
+    "color": "#E74C3C",
+    "lyric": "And you call me up again just to break me like a promise / So casually cruel in the name of being honest"
+  },
+  {
+    "id": 2,
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "description": "For when you find out your ex is moving on and you're definitely not okay with it, but trying to be classy about it.",
+    "tears": 9,
+    "tags": ["cry", "breakup", "sad"],
+    "drink": "London Fog Tea Latte",
+    "color": "#3498DB",
+    "lyric": "Never mind, I'll find someone like you / I wish nothing but the best for you, too"
+  },
+  {
+    "id": 3,
+    "title": "Royals",
+    "artist": "Lorde",
+    "description": "That phase where you're too cool for mainstream pop but also kind of wish you had a private jet.",
+    "tears": 2,
+    "tags": ["empower", "angry", "indie"],
+    "drink": "Iced Black Tea",
+    "color": "#2ECC71",
+    "lyric": "And we'll never be royals / It don't run in our blood"
+  },
+  {
+    "id": 4,
+    "title": "Without Me",
+    "artist": "Halsey",
+    "description": "When you realize you were the best thing that ever happened to them and they're definitely going to regret it.",
+    "tears": 5,
+    "tags": ["angry", "empower", "breakup"],
+    "drink": "Caramel Macchiato",
+    "color": "#9B59B6",
+    "lyric": "Found you when your heart was broke / I filled your cup until it overflowed"
+  },
+  {
+    "id": 5,
+    "title": "Nobody",
+    "artist": "Mitski",
+    "description": "For when you're alone on a Friday night and questioning every life choice that led you to this moment.",
+    "tears": 8,
+    "tags": ["cry", "lonely", "indie"],
+    "drink": "Plain Black Coffee",
+    "color": "#34495E",
+    "lyric": "And I don't want your pity / I just want somebody near me"
+  },
+  {
+    "id": 6,
+    "title": "Stay",
+    "artist": "Rihanna ft. Mikky Ekko",
+    "description": "That complicated situationship where you know you should leave but you just can't bring yourself to do it.",
+    "tears": 7,
+    "tags": ["cry", "complicated", "sad"],
+    "drink": "Vanilla Sweet Cream Cold Brew",
+    "color": "#E67E22",
+    "lyric": "Not really sure how to feel about it / Something in the way you move"
+  },
+  {
+    "id": 7,
+    "title": "Truth Hurts",
+    "artist": "Lizzo",
+    "description": "Post-breakup confidence anthem for when you remember you're a 100% that bitch.",
+    "tears": 1,
+    "tags": ["empower", "happy", "confidence"],
+    "drink": "Pink Drink",
+    "color": "#FF6B8B",
+    "lyric": "Why men great 'til they gotta be great? / Don't text me, tell it straight to my face"
+  },
+  {
+    "id": 8,
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "description": "The song for when you get your license but all you can think about is driving past your ex's house.",
+    "tears": 8,
+    "tags": ["cry", "nostalgic", "breakup"],
+    "drink": "Strawberry Açaí Refresher",
+    "color": "#1ABC9C",
+    "lyric": "And I just can't imagine how you could be so okay now that I'm gone"
+  }
+]

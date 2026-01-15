@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Bops - White Girl Feels</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with basic aesthetic -->
+        <header>
+            <h1><i class="fas fa-heart-crack"></i> Basic Bops</h1>
+            <p class="subtitle">The ultimate collection of white girl emotional anthems</p>
+            <div class="stats">
+                <span class="stat"><i class="fas fa-tint"></i> <span id="total-tears">0</span> virtual tears shed</span>
+                <span class="stat"><i class="fas fa-mug-hot"></i> <span id="total-lattes">0</span> pumpkin spice lattes</span>
+            </div>
+        </header>
+
+        <!-- Intro section -->
+        <section class="intro">
+            <p>Welcome to your safe space for crying in a Target parking lot, screaming lyrics in your car, and feeling all the feels. These are the songs that just <em>get it</em>.</p>
+            <p>Contributions welcome! See <a href="https://github.com/yourusername/basic-bops" target="_blank">GitHub</a> to add your own emotional bangers.</p>
+        </section>
+
+        <!-- Song filters -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All Bops</button>
+            <button class="filter-btn" data-filter="cry">Cry Session</button>
+            <button class="filter-btn" data-filter="empower">Girl Power</button>
+            <button class="filter-btn" data-filter="angry">Angry Bops</button>
+            <button class="filter-btn" data-filter="nostalgic">Nostalgia</button>
+        </div>
+
+        <!-- Songs grid -->
+        <div class="songs-container" id="songs-container">
+            <!-- Songs will be loaded here by JavaScript -->
+        </div>
+
+        <!-- Add song form (for future enhancement) -->
+        <section class="add-song">
+            <h2>Missing a bop?</h2>
+            <p>This is an open source project! Submit a pull request on GitHub to add your favorite emotional anthem.</p>
+            <a href="https://github.com/yourusername/basic-bops" class="github-btn" target="_blank">
+                <i class="fab fa-github"></i> Contribute on GitHub
+            </a>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made with <i class="fas fa-heart"></i> and <i class="fas fa-coffee"></i> for basic girls everywhere</p>
+            <p class="disclaimer">Not responsible for spontaneous crying sessions, excessive Starbucks purchases, or the sudden urge to text your ex.</p>
+            <p class="version">v1.0 - The "Red (Taylor's Version)" Edition</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

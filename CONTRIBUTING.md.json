@@ -1,0 +1,11 @@
+{
+  "id": 9,
+  "title": "Song Title",
+  "artist": "Artist Name",
+  "description": "Why this song hurts so good",
+  "tears": 7,
+  "tags": ["cry", "breakup"],
+  "drink": "Starbucks Drink",
+  "color": "#HEXCODE",
+  "lyric": "Most emotional line from the song"
+}
